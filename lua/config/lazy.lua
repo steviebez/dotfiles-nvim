@@ -21,16 +21,6 @@ require("lazy").setup({
     { import = "lazyvim.plugins.extras.lang.json" },
     { import = "lazyvim.plugins.extras.lang.typescript.vtsls" }, -- ← replaced
     { import = "plugins" }, -- ← picks up all subdirs
-    { import = "plugins.ai" }, -- ← picks up all subdirs
-    { import = "plugins.git" }, -- ← picks up all subdirs
-    { import = "plugins.grep" }, -- ← picks up all subdirs
-    { import = "plugins.lsp" }, -- ← picks up all subdirs
-    { import = "plugins.python" }, -- ← picks up all subdirs
-    { import = "plugins.render" }, -- ← picks up all subdirs
-    { import = "plugins.repl" }, -- ← picks up all subdirs
-    { import = "plugins.syntax" }, -- ← picks up all subdirs
-    { import = "plugins.task" }, -- ← picks up all subdirs
-    { import = "plugins.terminal" }, -- ← picks up all subdirs
   },
   defaults = {
     lazy = true,

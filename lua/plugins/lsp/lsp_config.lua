@@ -1,8 +1,5 @@
 return {
   "neovim/nvim-lspconfig",
-  dependencies = {
-    "jose-elias-alvarez/typescript.nvim",
-  },
   ---@type LazyVim.LspOptions
   opts = {
     servers = {
@@ -27,34 +24,10 @@ return {
           },
         },
       },
-
-      -- ── TypeScript (ready for when you need it) ────────────────────────
-      tsserver = {},
-    },
-
-    setup = {
-      tsserver = function(_, opts)
-        require("typescript").setup({ server = opts })
-        return true -- skip default lspconfig setup
-      end,
     },
   },
 
   keys = {
-    -- typescript
-    {
-      "<leader>co",
-      "<cmd>TypescriptOrganizeImports<CR>",
-      desc = "Organize Imports",
-      ft = { "typescript", "typescriptreact" },
-    },
-    {
-      "<leader>cR",
-      "<cmd>TypescriptRenameFile<CR>",
-      desc = "Rename File",
-      ft = { "typescript", "typescriptreact" },
-    },
-
     -- general lsp (works across all languages)
     { "gd", "<cmd>lua vim.lsp.buf.definition()<cr>", desc = "Go to definition" },
     { "gr", "<cmd>lua vim.lsp.buf.references()<cr>", desc = "References" },

@@ -14,11 +14,9 @@ return {
       "python",
       "query",
       "regex",
-      "tsx",
       "typescript",
       "vim",
       "yaml",
-      "typescript",
     })
   end,
 }
